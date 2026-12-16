@@ -1,0 +1,5 @@
+gateway,first_attempts,failed,fail_rate_pct
+Stripe,27560,1564,5.67
+Razorpay,19068,1426,7.48
+Adyen,6349,547,8.62
+PayPal,9396,631,6.72

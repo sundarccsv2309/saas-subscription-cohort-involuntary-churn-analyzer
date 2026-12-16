@@ -1,0 +1,9 @@
+billing_interval,payment_gateway,subscriptions,involuntary_churned,voluntary_cancelled,involuntary_churn_pct
+monthly,PayPal,558,153,157,27.42
+monthly,Adyen,367,92,91,25.07
+monthly,Stripe,1694,414,447,24.44
+monthly,Razorpay,1159,276,323,23.81
+annual,Adyen,110,9,29,8.18
+annual,PayPal,194,9,41,4.64
+annual,Stripe,534,20,117,3.75
+annual,Razorpay,384,14,111,3.65
